@@ -1,0 +1,6 @@
+﻿Model,Uygulama,Veri,İşletim Sistemi,Sunucu,Depolama,Ağ
+IaaS,Müşteri,Müşteri,Müşteri,Sağlayıcı,Sağlayıcı,Sağlayıcı
+PaaS,Müşteri,Müşteri,Sağlayıcı,Sağlayıcı,Sağlayıcı,Sağlayıcı
+SaaS,Sağlayıcı,Müşteri,Sağlayıcı,Sağlayıcı,Sağlayıcı,Sağlayıcı
+FaaS,Müşteri,Müşteri,Sağlayıcı,Sağlayıcı,Sağlayıcı,Sağlayıcı
+DaaS,Müşteri,Müşteri,Müşteri,Sağlayıcı,Sağlayıcı,Sağlayıcı
