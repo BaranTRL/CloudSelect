@@ -24,6 +24,8 @@ Sol ve orta sütun iki ayrı başlangıç yolunu gösterir. Her iki sürüm de s
 
 [Katman analizinde](outputs/katman_analizi.csv) IaaS ve DaaS 3, PaaS ve FaaS 2, SaaS 1 katmanla eşleşti. [Grafik](outputs/servis_karsilastirma.png) ve [beş senaryo](outputs/senaryo_sonuclari.csv) aynı klasördedir.
 
+![Müşterinin yönettiği katman sayısı — IaaS 3, PaaS 2, SaaS 1, FaaS 2, DaaS 3](outputs/servis_karsilastirma.png)
+
 Karar önceliği masaüstü (DaaS), hazır uygulama (SaaS), işletim sistemi kontrolü (IaaS) ve olayla çalışan kısa fonksiyon (FaaS) şeklindedir. İlk olumlu yanıt belirleyicidir. Dört olumsuz yanıtta yönetilen bir platformda uygulama yayınlanacağı varsayılır (PaaS).
 
 ## Sorumluluk matrisi
