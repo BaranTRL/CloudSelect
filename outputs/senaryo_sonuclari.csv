@@ -1,6 +1,6 @@
-﻿Senaryo,Model,Gerekçe
-Uzaktan çalışan ekip,DaaS,Çalışanlara uzaktan erişilen bir masaüstü gerekiyor.
-Hazır muhasebe programı,SaaS,Hazır yazılım ihtiyacı karşılıyor.
-Özel işletim sistemi ayarlı oyun sunucusu,IaaS,Sanal sunucunun işletim sistemini siz yönetmek istiyorsunuz.
-Yüklenen fotoğrafı küçültme,FaaS,Bir olay gerçekleştiğinde kısa bir fonksiyon çalışacak.
-Yönetilen platformda okul sitesi,PaaS,Kendi uygulamanızı işletim sistemini yönetmeden yayınlayabilirsiniz.
+﻿Senaryo,İhtiyaç,Masaüstü,Hazır yazılım,İşletim sistemi yönetimi,Olay,Model,Gerekçe,Örnek hizmet
+Mimarlık ofisi,Mimarlar farklı şehirlerden aynı iş masaüstüne bağlanıp çizim araçlarına ve dosyalarına erişmek istiyor.,Evet,Hayır,Hayır,Hayır,DaaS,Çalışanlara uzaktan erişilen bir masaüstü gerekiyor.,Windows 365
+Butik mağaza,"Teknik ekibi olmayan bir butik, faturalarını ve gelir gider kayıtlarını hazır bir ön muhasebe uygulamasında tutmak istiyor.",Hayır,Evet,Hayır,Hayır,SaaS,Hazır yazılım ihtiyacı karşılıyor.,Paraşüt
+Çok oyunculu oyun,Oyun ekibi özel sunucu yazılımı kurmak ve performans için işletim sisteminin ayarlarını değiştirmek istiyor.,Hayır,Hayır,Evet,Hayır,IaaS,Sanal sunucunun işletim sistemini siz yönetmek istiyorsunuz.,Amazon EC2
+E-ticaret sitesi,Satıcı yeni bir ürün fotoğrafı yüklediğinde kısa bir fonksiyon fotoğrafı otomatik olarak küçültecek.,Hayır,Hayır,Hayır,Evet,FaaS,Bir olay gerçekleştiğinde kısa bir fonksiyon çalışacak.,AWS Lambda
+Üniversite kulüpleri,Üniversite ekibi etkinlik duyuruları ve kayıtlar için kendi web uygulamasını sunucu bakımıyla uğraşmadan yayımlamak istiyor.,Hayır,Hayır,Hayır,Hayır,PaaS,Kendi uygulamanızı işletim sistemini yönetmeden yayınlayabilirsiniz.,Azure App Service
